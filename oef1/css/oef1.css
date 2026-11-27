@@ -6,9 +6,12 @@
 }
 header, footer {
   text-align: center;
-  margin: 2rem;
+  margin: 1rem;
 }
 
+footer{
+  font-style: italic;
+}
 body {
   line-height: 1.5; /* Do not remove this line */
   background-color: #dceeff;
@@ -17,27 +20,65 @@ body {
 
 }
 .smurf-gallery {
-  display: grid;
-  background-color: #ffffff;
-  grid-template-columns: repeat(3, 1fr);
+  display: flex;
+  flex-flow: row wrap;
   gap: 16px;
 
 }
-.page-shell {
+
+.smurf-card{
+  flex: 1 1 30%;
+  background-color: #f9fcff;
+  border: 1px solid #d4e6f8;
+  border-radius: 10px;
+  padding: 1rem;
+  position: relative;
+}
+.smurf-card.featured-card{
+  border-width: 4px;
+}
+#page-shell {
   max-width: 1000px;
   min-width: 320px;
   margin: 2rem auto;
   padding: 2rem;
-  background-color: #ffffff;
   border-radius: 16px;
+  background-color: #ffffff;
 }
 
-img{
-  max-width: 120px;
+.smurf-card img{
+  width: 120px;
   float: right;
+  margin-top: 1rem;
+  margin-left: 0.5rem;
 
+}
+.smurf-role{
+  color: #1f4b82;
+  font-weight: bold;
 }
 
 .card-badge{
   border-radius: 15px;
+  background-color: #f2b134;
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  padding: 0.25rem 0.5rem;
+  font-weight: bold;
+
+}
+
+@media screen and (max-width: 1000px){
+  .smurf-card{flex: 1 1 40%;
+  }
+}
+@media screen and (max-width: 600px){
+  .smurf-card{
+    flex: 1 1 100%;
+  }
+  .smurf-card img {
+    float: none;
+    margin-left: 0;
+  }
 }

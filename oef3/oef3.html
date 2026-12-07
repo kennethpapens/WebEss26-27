@@ -9,8 +9,47 @@
 <body>
 	<main>
 		<h1>Smurfenformulier</h1>
-		<form>
+		<form action="verwerk.html" method="GET">
+			<input type="hidden" name="userId" value="123-654" />
+			<div class="row">
+				<div class="col col-4 informatie">
+					<label for="smurf-name">Naam van je smurf</label>
+					<input type="text" id="smurf-name" name="smurfName" placeholder="Bv. Brilsmurf" required />
+				</div>
+				<div class="col col-4 informatie">
 
+					<label for="arrival-date">Aankomstdatum in het dorp</label>
+					<input type="date" id="arrival-date" name="arrivalDate" />
+				</div>
+			</div>
+			<fieldset class="col col-12 keuze">
+				<legend>Favoriete taak</legend>
+				<div>
+					<input type="radio" id="task-berries" name="task" value="berries" required />
+					<label for="task-berries">Bessen verzamelen</label>
+				</div>
+				<div>
+					<input type="radio" id="task-entertain" name="task" value="entertain" />
+					<label for="task-entertain">Smurfen entertainen</label>
+				</div>
+				<div>
+					<input type="radio" id="task-whistle" name="task" value="whistle" />
+					<label for="task-whistle">Fluiten in het bos</label>
+				</div>
+			</fieldset>
+
+			<div>
+				<label for="story">Vertel kort het verhaal van deze smurf</label>
+			</div>
+			<div class="col col-12">
+			<textarea id="story" name="story" rows="4" required></textarea>
+			</div>
+			<div class = "row">
+			<div class="col col-11"></div>
+			<div class="col col-1">
+			<button type="submit">Verzenden</button>
+			</div>
+			</div>
 		</form>
 	</main>
 </body>

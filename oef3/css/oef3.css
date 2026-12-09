@@ -22,9 +22,6 @@ body {
     width: 100%;
   }
 
-  button{
-  }
-
 .row {
   width:100%;
   display:flex;
@@ -41,6 +38,35 @@ body {
   padding : 1rem;
   margin-top: 1em;
   margin-bottom: 1em;
+}
+
+button{
+  width: 100px;
+  height: 40px;
+}
+
+input[type="text"],
+input[type="date"],
+textarea {
+  padding: 0.5rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+fieldset label {
+  display: inline;
+
+}
+
+fieldset{
+  margin-bottom: 0.25rem;
+}
+
+.keuze > div {
+  margin-bottom: 0.25rem;
 }
 
 .col-1 { flex: 1; }
